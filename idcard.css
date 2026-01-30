@@ -1,0 +1,127 @@
+.main-container{
+gap: 25px;
+border: 2px solid black;
+overflow: auto;
+text-align: justify;
+padding: 10px;
+position: relative;
+width: 550px;
+height: 400px;
+ /*display: inline-block;*/
+}
+.logo{
+	 position: absolute;
+  top: 10px;             
+  left: 10px; 
+	height:50px;
+	width:50px;
+	border: none !important;
+  border-radius: 0;
+	
+}
+.logo2{
+	position: absolute;
+  top: 66px;   
+  left: 10px;
+  height: 45px;
+  width: 45px;
+  border: none !important;
+}
+.logo3{
+	position: absolute;
+  top: 30px;
+  right: 10px;
+  height: 55px;
+  width: 55px;
+  border: none !important;
+  border-radius: 0;
+
+}
+.clg{
+	color: purple;
+	text-align:center;
+	margin:0;
+}
+h3{
+	text-align:center;
+	color:red;
+	
+}
+h5{
+	
+	text-align:center;
+	margin:0;
+}
+mark{
+	color: white;
+	background-color:green;
+}
+.details{
+	/* float:right; */
+	margin: 5px;
+	margin-top: 0;
+	z-index: 1;
+}
+.details span{
+	color: blue;
+}
+.details .phone {
+  color: #C71585; /* dark pink */
+}
+.heading{
+	text-align:center;
+	margin:0;
+}
+.de{
+color: deeppink;	
+margin:0;
+margin-top:0;
+}
+.details {
+  position: relative;      
+  margin: 5px;
+  margin-top: 0;
+  padding: 10px;               
+ 
+}
+.scanner-img{
+	height: 100px;
+  width: 100px;
+   top: 0;
+  right: 20px;
+	position: absolute;
+	 border: none !important;
+}
+
+img{
+	float: left;
+	width:150px;
+	height:200px;
+	border-radius: 20%;
+	margin-right: 20px;
+    margin-top: 1px;
+    border: 2px solid black;
+	
+}
+.sign-area {
+  position: absolute;
+  bottom: 15px;
+  right: 20px;
+  text-align: center;
+}
+
+.sign-area img.signature-img {
+  width: 100px;
+  height: auto;
+  border: none;
+  border-radius: 0;
+  display: block;
+  margin-bottom: 00;
+ margin:0;
+}
+
+.sign-area b {
+  display: block;
+  font-size: 14px;
+  color:black;
+}
